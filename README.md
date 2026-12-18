@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Sitio web de Ing. Andreé Robles
 
-## Getting Started
+Hecho con Next.js y Tailwind CSS.
 
-First, run the development server:
+## Ver el sitio en tu computadora
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre http://localhost:3000.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Cambiar textos, servicios y contacto
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Todo el contenido está en `lib/data.js`. Los colores están al inicio de `app/globals.css`.
 
-## Learn More
+## Agregar videos
 
-To learn more about Next.js, take a look at the following resources:
+| Video | Dónde va |
+| --- | --- |
+| Presentación | `public/video/presentacion.mp4` |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Al guardar el archivo con ese nombre, el video aparece solo en la página.
+Si la página ya está publicada, sube el cambio a GitHub para que se vuelva a generar.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Usa MP4 (H.264), idealmente de menos de 30 MB. GitHub no acepta archivos de más de 100 MB.
+Para videos largos, súbelos a YouTube y pega el ID en `introVideo.youtubeId`, en `lib/data.js`.
 
-## Deploy on Vercel
+## Agregar fotos de instalaciones
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Guarda tus fotos (JPG, PNG o WebP) en `public/fotos`. Aparecen solas debajo del comparador de Excel.
+Ponles nombres descriptivos, por ejemplo `camaras-tienda-zona-3.jpg`, porque el nombre se usa como descripción.
